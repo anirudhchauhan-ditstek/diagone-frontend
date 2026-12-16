@@ -7,7 +7,7 @@ An interactive, front-end-only mockup of the Diagone diagnostic testing platform
 ```bash
 npm install
 npm run dev            # http://localhost:3000
-npm run build          # static export to out/
+npm run build          
 npm run build:single   # one self-contained HTML file at dist/diagone.html
 npm run typecheck && npm run lint
 ```
